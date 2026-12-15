@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://quocan050302.github.io/sitemap.xml

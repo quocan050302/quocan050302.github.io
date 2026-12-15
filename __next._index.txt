@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2pg4vfyu5daqw.js"
+3:"/_next/static/chunks/2_9q8q4wc3gg-.js"
+4:"/_next/static/chunks/15aqufxhkup6x.js"
+5:"/_next/static/chunks/2_m07ra230shg.js"
+6:"/_next/static/chunks/31soio6bvuj_i.js"
+7:"/_next/static/chunks/18-xoq3m_xib9.js"
+8:I[1661,["$2","$3","$4","$5","$6","$7"],"Providers"]
+9:I[66618,["$2","$3","$4","$5","$6","$7"],"NuqsAdapter"]
+a:I[61983,["$2","$3","$4","$5","$6","$7"],"default"]
+b:I[34516,["$2","$3","$4","$5","$6","$7"],"default"]
+c:"/_next/static/chunks/0hwi3uuzhzd75.js"
+d:"/_next/static/chunks/00-mj10yj-531.js"
+e:"/_next/static/chunks/1yu2dfgsec3rc.js"
+f:"/_next/static/chunks/30mcbvirdja4l.js"
+10:I[48502,["$2","$3","$4","$5","$6","$7","$c","$d","$e","$f"],"Button"]
+:HL["/_next/static/chunks/1beyu-ymks3tl.css","style"]
+:HL["/_next/static/chunks/0f1835k2ppr1l.css","style"]
+13:X
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1beyu-ymks3tl.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0f1835k2ppr1l.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2pg4vfyu5daqw.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2_9q8q4wc3gg-.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/15aqufxhkup6x.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/2_m07ra230shg.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/31soio6bvuj_i.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/18-xoq3m_xib9.js","async":true}]],["$","html",null,{"lang":"en","className":"z5BSLa_variable gGWjuq_variable c4aEYq_variable GqF5Fa_variable Y61LwW_variable [--font-sans:var(--font-geist-sans)] [--font-serif:var(--font-geist-serif)]","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"type":"text/javascript","dangerouslySetInnerHTML":{"__html":"\n  try {\n    if (localStorage.theme === 'dark' || ((!('theme' in localStorage) || localStorage.theme === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {\n      document.querySelector('meta[name=\"theme-color\"]').setAttribute('content', '#09090b')\n    }\n  } catch (_) {}\n\n  try {\n    if (/(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {\n      document.documentElement.classList.add('os-macos')\n    }\n  } catch (_) {}\n"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://quocan050302.github.io/#website\",\"name\":\"Nguyen Quoc An\",\"url\":\"https://quocan050302.github.io\",\"author\":{\"@type\":\"Person\",\"@id\":\"https://quocan050302.github.io/#person\",\"name\":\"Nguyen Quoc An\",\"givenName\":\"An\",\"familyName\":\"Nguyen Quoc\",\"alternateName\":[\"quocan050302\"],\"identifier\":\"quocan050302\",\"description\":\"Frontend Engineer (React & TypeScript) with 3+ years of experience building complex web applications, including healthcare information system workflows.\",\"jobTitle\":\"Frontend Engineer\",\"image\":\"/avatar.png\",\"url\":\"https://quocan050302.github.io\",\"sameAs\":[\"https://github.com/quocan050302\",\"https://www.linkedin.com/in/an-nguyen-quoc-6a3664278/\"]}}"}}]]}],["$","body",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"grid min-h-svh place-items-center py-6","children":["$","section",null,{"className":"flex flex-col items-center gap-6","children":[["$","h1",null,{"className":"font-mono text-8xl font-medium","children":"404"}],["$","$L10",null,{"data-slot":"button","className":"group/button inline-flex shrink-0 items-center justify-center border bg-clip-padding text-sm font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 border-foreground bg-background text-foreground hover:bg-muted aria-expanded:bg-muted dark:border-muted-foreground h-9 gap-1.5 px-2.5 in-data-[slot=button-group]:rounded-lg has-data-[icon=inline-end]:pr-2 has-data-[icon=inline-start]:pl-2 rounded-none","nativeButton":false,"render":"$L11"}]]}]}],[]]}]}]}]}]]}]]}],"p":"$@12","v":null,"s":"$13"}}},"u":"$@14","b":"ecpzgeBCWQlBLO41zDPh8"}
+15:I[34322,["$2","$3","$4","$5","$6","$7","$c","$d","$e"],""]
+16:I[11093,["$2","$3","$4","$5","$6","$7","$c","$d","$e","$f"],"default"]
+11:["$","$L15",null,{"href":"/","children":["Go to Home",["$","$L16",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]}}]]}]
+13:300
+14:true
+13:C
+12:"$undefined"
